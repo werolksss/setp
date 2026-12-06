@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../source/repos/Solution1/ConsoleApp1/ConsoleApp1.csproj" Id="e7c88fcb-b315-4ab1-9342-eb51350d01b7" />
+  <Project Path="../source/repos/Solution1/ConsoleApplication1/ConsoleApplication1.vcxproj" Id="0350db64-f580-4804-96b5-03abd2cc113f" />
+</Solution>
